@@ -1,34 +1,18 @@
-# Riera Propiedades — inmobiliaria
+# Riera Propiedades — demo de inmobiliaria
 
-Demo de rubro **inmobiliaria** para el catálogo de Soporte Cyclops.
-El negocio es ficticio: el nombre, la dirección y el teléfono no corresponden
-a ningún comercio real.
+Demo de [Soporte Cyclops](https://www.soportecyclops.com.ar). Negocio ficticio. Vite + three.js + GSAP (ScrollTrigger, SplitText, DrawSVG) + Lenis.
 
-Publicada en https://www.soportecyclops.com.ar/demos/
+- **Barrio 3D de noche**: ciudad low-poly con ventanas que se encienden, una torre protagonista, el anillo de las diez cuadras de la tasación y pines de operaciones cerradas, todo ligado al scroll.
+- **Tasá tu propiedad**: barrio + tipo + estado + metros → rango orientativo de venta y alquiler y tasación formal con el tasador asignado.
+- **Reserva en cinco pasos** con elección de martillero, visitas y disponibilidad de ejemplo.
+- Mapa de Google, cursor propio, degradación sin JS / sin WebGL / con movimiento reducido.
 
-## Decisiones de diseño
+## Uso
 
-- **Paleta:** carbón, cobre y hueso
-- **Tipografía:** Fraunces + Work Sans
-- **Radio:** 6px
-- **Sin fotografías:** la página está resuelta con tipografía, color y
-  composición. Cuando haya fotos del cliente, los lugares naturales son el
-  hero y la sección de contenido principal.
+```
+npm install
+npm run dev
+npm run build    # dist/ con rutas relativas
+```
 
-Cada demo del catálogo tiene paleta, tipografía, radio y ritmo de espaciado
-propios. No comparten andamio: el argumento de venta es que ninguna se
-parece a la otra, así que el código tampoco.
-
-## Estructura
-
-- `index.html` — una sola página
-- `style.css` — tokens propios en `:root`, sin dependencias
-- `main.js` — menú móvil y validación del formulario con el error al lado
-  del campo, estado "enviando" y mensaje de éxito
-- `favicon.svg`
-
-## Accesibilidad
-
-Enlace para saltar al contenido, un solo `h1`, `:focus-visible` en todo lo
-enfocable, `:disabled` en los botones, área táctil de 44px,
-`prefers-reduced-motion` y cero desborde horizontal a 390px.
+Los valores del estimador y la disponibilidad son de ejemplo: en una web real se conectan a datos de operaciones y a la agenda.

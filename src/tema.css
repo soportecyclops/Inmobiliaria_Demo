@@ -1,0 +1,58 @@
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/fraunces-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/fraunces-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Work Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/work-sans-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Work Sans';font-style:normal;font-weight:500;font-display:swap;src:url('/fonts/work-sans-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Work Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/work-sans-600-normal.woff2') format('woff2')}
+
+/* Riera: carbón de noche, cobre cálido, hueso. Serif con carácter para los títulos. */
+:root{
+  --noche:#0b0d10;--noche-alto:#13161a;--noche-medio:#1b2024;--noche-rgb:11 13 16;
+  --crudo:#f3f0eb;--crudo-hondo:#e7e2d9;--crudo-rgb:243 240 235;--suave:#c9c4ba;
+  --senal:#e29a63;--senal-viva:#e29a63;--senal-os:#8f5930;--viva-rgb:226 154 99;
+  --ok:#8fb59a;--ok-rgb:143 181 154;--acento2-rgb:126 156 184;--acento2-os:#3b5266;
+  --gris:#9aa2a8;--linea:rgb(243 240 235/.14);
+  --tit:'Fraunces',Georgia,serif;
+  --dato:'Work Sans',system-ui,-apple-system,sans-serif;
+}
+body,p,li,td,th,summary,label,input,select,textarea,button{font-family:var(--dato)}
+h1,h2,h3,.sello b,.tiempo__n,.oficio__cifra b,.intro__marca{font-weight:500}
+h1{letter-spacing:-.02em;line-height:.95}
+h2{letter-spacing:-.015em}
+.dato,.rotulo,.chapa,.estado,.libre,.golpe,.pasos li,.nota,.chip span,.hud,.tiempos__cuenta,.saltar{font-family:var(--dato);font-weight:600}
+.golpe,.chip input:checked+span,.rutas .turno,.ir-al-grano{color:#0b0d10}
+.rutas .turno{background:var(--senal)}
+.chip input:checked+span{background:var(--senal);border-color:var(--senal)}
+.avatar{color:#0b0d10;font-family:var(--tit);font-weight:600}
+.cierre{background:var(--crudo)}
+.cierre h2,.cierre h3,.cierre p,.cierre a{color:#0b0d10}
+.cierre h3{color:var(--senal-os)}
+.cierre__legal p{color:#52585d}
+.cierre .mapa .golpe--fantasma{color:#0b0d10;border-color:#0b0d10}
+
+/* Tasación */
+.armar__escena{aspect-ratio:auto;max-height:none;max-width:34rem;display:grid;gap:1rem;align-content:start;padding:1.4rem;border:1px solid var(--linea);border-radius:6px;background:linear-gradient(180deg,var(--noche-medio),var(--noche))}
+.tasa-svg{width:100%;height:auto;overflow:visible}
+.t-m2{fill:var(--crudo);font:500 22px var(--tit)}
+.t-v{fill:var(--senal-viva);font:500 26px var(--tit)}
+.t-s{fill:var(--gris);font:500 11px var(--dato);letter-spacing:.08em;text-transform:uppercase}
+.rango{display:grid;gap:.6rem;font:600 .8rem var(--dato);letter-spacing:.12em;text-transform:uppercase;color:var(--gris)}
+.rango b{color:var(--senal-viva);font-weight:600;margin-left:.4rem}
+.rango input{width:100%;accent-color:var(--senal)}
+
+/* Cartera */
+.cartera{list-style:none;margin:2.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.2rem}
+.ficha{display:grid;gap:.7rem;align-content:start;padding:1.5rem;border:1px solid var(--linea);border-radius:6px;background:var(--noche-alto)}
+.ficha h3{font:500 1.35rem var(--tit);margin:0}
+.ficha p{margin:0;color:var(--suave);font-size:.95rem}
+.ficha__tag{font:600 .7rem var(--dato)!important;letter-spacing:.18em;text-transform:uppercase;color:var(--senal-viva)!important}
+.ficha__lugar{color:var(--crudo)!important;font-weight:500}
+.ficha__datos{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.ficha__datos li{padding:.2rem .6rem;border:1px solid var(--linea);border-radius:99px;font-size:.78rem;color:var(--suave)}
+.ficha__precio{font:500 1.5rem var(--tit)!important;color:var(--crudo)!important;margin-top:.3rem!important}
+.corte__panel,.corte__grupo,.rango{min-width:0}
+.rango input{display:block;width:100%;max-width:100%;min-width:0;margin:.5rem 0 0;box-sizing:border-box}
+@media (max-width:30rem){.armar__escena{padding:1rem}}
+@media (max-width:56rem){.corte{grid-template-columns:minmax(0,1fr)}.chip span{padding:.55rem .75rem;letter-spacing:.03em}}
+.corte__panel{grid-template-columns:minmax(0,1fr)}
+.corte__lectura li,.corte__lectura span,.corte__lectura em,.resumen *{min-width:0;overflow-wrap:anywhere}
+.corte__lectura li{grid-template-columns:minmax(0,auto) minmax(0,1fr)}
