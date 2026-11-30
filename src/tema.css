@@ -56,3 +56,7 @@ h2{letter-spacing:-.015em}
 .corte__panel{grid-template-columns:minmax(0,1fr)}
 .corte__lectura li,.corte__lectura span,.corte__lectura em,.resumen *{min-width:0;overflow-wrap:anywhere}
 .corte__lectura li{grid-template-columns:minmax(0,auto) minmax(0,1fr)}
+
+.golpe--fantasma,.golpe--fantasma:hover{color:var(--crudo)}
+
+h1{font-size:clamp(2rem,min(5.4vw,9.4vh),5.2rem)!important}
